@@ -1,0 +1,3 @@
+-keep class com.freddy.panelff.** { *; }
+-keep class * extends android.accessibilityservice.AccessibilityService { *; }
+-keep class * extends android.app.Service { *; }
