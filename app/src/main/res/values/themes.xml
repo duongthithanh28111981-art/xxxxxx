@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.PanelFF" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#0B0E0B</item>
+        <item name="android:windowBackground">#050705</item>
+    </style>
+</resources>
